@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum - Breidy</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+</head>
+
+<body>
+
+  <!-- ======= NAVEGACIÓN ======= -->
+  <nav>
+    <a href="#Inicio">Inicio</a>
+    <a href="#Sobre-mi">Sobre mí</a>
+    <a href="#Proyectos">Proyectos</a>
+    <a href="#Contacto">Contacto</a>
+  </nav>
+
+  <!-- ======= ENCABEZADO ======= -->
+  <header>
+    <img src="Imagenes/foto2x2.jpg" alt="Foto de perfil" width="125">
+
+    <div>
+      <h1>Breidy Samir Aquino Novas</h1>
+      <p>Estudiante de Ingeniería en Sistemas 💻</p>
+      <a href="https://github.com/breidy12" target="_blank" class="github-icon">
+        <i class="fa-brands fa-square-github"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- ======= CONTENIDO PRINCIPAL ======= -->
+  <main>
+
+    <!-- ======= INICIO ======= -->
+    <section id="Inicio">
+      <h2>Inicio</h2>
+      <p>Bienvenido a mi portafolio personal.</p>
+    </section>
+
+    <!-- ======= SOBRE MÍ ======= -->
+    <section id="Sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>
+        Me apasiona el análisis de datos y el desarrollo web.<br>
+        Me considero una persona responsable, con ganas de aprender y mejorar constantemente.
+      </p>
+    </section>
+
+    <!-- ======= PROYECTOS ======= -->
+    <section id="Proyectos">
+      <h2>Proyectos</h2>
+
+      <div class="proyectos-container">
+
+        <!-- Proyecto Login -->
+        <div class="proyecto">
+          <img src="Imagenes/Login.jpg" alt="Proyecto Login">
+          <h3>Login</h3>
+          <p>
+            Interfaz de inicio de sesión con un diseño moderno y responsivo.  
+            Incluye validación básica y animaciones suaves.
+          </p>
+          <p class="herramientas"><strong>Herramientas:</strong> HTML, CSS</p>
+        </div>
+
+        <!-- Proyecto Dashboard -->
+        <div class="proyecto">
+          <img src="Imagenes/Dashborad.jpg" alt="Proyecto Dashboard de Coca-Cola">
+          <h3>Dashboard de Ventas - Coca-Cola</h3>
+          <p>
+            Análisis interactivo de ventas de Coca-Cola realizado en Power BI.  
+            Incluye visualizaciones sobre ingresos, regiones, productos más vendidos y rendimiento por período.
+          </p>
+          <p class="herramientas"><strong>Herramientas:</strong> Power BI</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======= CONTACTO ======= -->
+    <section id="Contacto">
+      <h2>Contacto</h2>
+      <p>Si deseas ponerte en contacto conmigo, completa el siguiente formulario:</p>
+
+      <form class="form-contacto" action="mailto:tucorreo@ejemplo.com" method="post" enctype="text/plain">
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tucorreo@email.com" required>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+</body>
+</html>
+
+
