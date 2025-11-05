@@ -1,23 +1,58 @@
-/* === ESTILOS GENERALES === */
-body {
-  height: 100vh;
+/* === RESETEO Y CONFIGURACIÓN === */
+* {
   margin: 0;
-  background: linear-gradient(135deg, #081b29, #0d1e30);
-  color: white;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
 }
 
 html {
   scroll-behavior: smooth;
 }
 
+body {
+  background: linear-gradient(135deg, #081b29, #0d1e30);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* === NAVEGACIÓN FIJA === */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+  padding: 12px 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 18px;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.navbar a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: yellow;
+}
+
 /* === ENCABEZADO === */
 header {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 20px;
-  padding-top: 50px;
+  padding-top: 100px; /* deja espacio por el menú fijo */
+  text-align: center;
+  min-height: 100vh;
 }
 
 header img {
@@ -26,80 +61,38 @@ header img {
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid white;
+  margin-bottom: 20px;
 }
 
-h1, p {
-  margin: 0;
-  text-align: center;
+header h1 {
+  margin-bottom: 8px;
 }
 
-/* === ICONO DE GITHUB === */
 .github-icon {
   color: white;
-  font-size: 2.5em;
-  display: inline-block;
+  font-size: 2.3em;
   margin-top: 10px;
   transition: color 0.3s;
-  text-decoration: none;
-  cursor: pointer;
 }
 
 .github-icon:hover {
   color: yellow;
 }
 
-/* === MENÚ DE NAVEGACIÓN === */
-nav {
-  text-align: center;
-  font-weight: bold;
-  font-size: 15px;
-  margin-top: 30px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 15px;
-  padding: 8px 12px;
-  border-radius: 8px;
-  transition: all 0.3s ease;
-}
-
-nav a:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-  color: yellow;
-  text-decoration: underline;
-}
-
-/* === CONTENIDO PRINCIPAL === */
-main {
+/* === SECCIONES === */
+main section {
+  padding: 100px 20px;
   max-width: 900px;
-  margin: 80px auto;
-  text-align: justify;
-  line-height: 1.6;
-  background: rgba(255, 255, 255, 0.05);
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-  transition: transform 0.3s ease;
-}
-
-main:hover {
-  transform: translateY(-5px);
+  margin: 0 auto;
+  text-align: center;
 }
 
 main h2 {
-  text-align: center;
   color: yellow;
   margin-bottom: 25px;
 }
 
-main p {
-  color: white;
-  font-size: 15px;
-}
-
-/* === SECCIÓN DE PROYECTOS === */
+/* === PROYECTOS === */
 .proyectos-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -135,30 +128,11 @@ main p {
   font-size: 18px;
 }
 
-.proyecto p {
-  color: white;
-  font-size: 14px;
-}
-
-.herramientas {
-  margin-top: 10px;
-  font-style: italic;
-  color: #dcdcdc;
-}
-
-/* === SECCIÓN DE CONTACTO === */
+/* === CONTACTO === */
 #Contacto {
-  text-align: center;
-  margin-top: 60px;
+  margin-top: 80px;
 }
 
-#Contacto p {
-  font-size: 15px;
-  color: #f0f0f0;
-  margin-bottom: 25px;
-}
-
-/* === FORMULARIO DE CONTACTO === */
 .form-contacto {
   display: flex;
   flex-direction: column;
@@ -172,28 +146,27 @@ main p {
 }
 
 .campo {
-  display: flex;
-  flex-direction: column;
   width: 100%;
   margin-bottom: 15px;
+  text-align: left;
 }
 
 .campo label {
   font-weight: bold;
   color: yellow;
   margin-bottom: 6px;
-  text-align: left;
+  display: block;
 }
 
 .campo input,
 .campo textarea {
+  width: 100%;
   padding: 10px;
   border: none;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.1);
   color: white;
   font-size: 14px;
-  resize: none;
 }
 
 .campo input:focus,
@@ -202,7 +175,6 @@ main p {
   box-shadow: 0 0 8px yellow;
 }
 
-/* === BOTÓN === */
 button {
   background-color: yellow;
   color: #081b29;
@@ -217,11 +189,6 @@ button {
 button:hover {
   background-color: #d4b400;
   transform: scale(1.05);
-}
-
-/* === EFECTO SUAVE EN TRANSICIONES === */
-* {
-  transition: all 0.3s ease;
 }
 
 
